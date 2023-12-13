@@ -17,8 +17,8 @@ where, sd is standard deviation of data object j in data set.
 
 ## 3. Pareto-Scaling
 > Equation: <br>
- out = (metabolite<sub>ij</sub> - mean<sub>j</sub>)/(sd<sup>0.5</sup>) 
+ out = (x<sub>ij</sub> - mean<sub>j</sub>)/(sd<sup>0.5</sup>) 
 
 ## 4. Range-Scaling
 > Equation: <br>
- out = (metabolite<sub>ij</sub> - mean<sub>j</sub>)/(range(metabolite<sub>ij</sub>)) 
+ out = (x<sub>ij</sub> - mean<sub>j</sub>)/(range(x<sub>ij</sub>)) 
