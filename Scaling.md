@@ -5,7 +5,7 @@
 > Equation:<br>
  out = (metabolite<sub>ij</sub> - mean<sub>j</sub>)<br>
 
-where, metabolite<sub>ij</sub> is the value (e.g., intensity) of metabolite from sample i, for metabolite j in the data set. Mean<sub>j</sub> is the mean intensity of metabolite j in data set. 
+where, metabolite<sub>ij</sub> is the value (e.g., intensity) of metabolite from sample i, for metabolite j in the data set. Mean<sub>j</sub> is the mean intensity of metabolite j in data set, and i represents the sample. 
 
 
 ## 2. Auto-Scaling
